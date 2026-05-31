@@ -1,8 +1,4 @@
-# ============================================================
 # run.do  –  ModelSim script for full 63-vector testbench
-# ============================================================
-# Run from project root:
-#   vsim -do sim/run.do
 
 vlib work
 vmap work work

@@ -1,5 +1,5 @@
 /*
-tb_aes_top.v - AES-128 testbench
+tb_aes_top.v - AES-128 baseline model testbench
 
 	Reads plaintext, key, and expected ciphertext from .txt files
 	Runs all test vectors and reporting PASS/FAIL
@@ -88,10 +88,10 @@ module tb_aes_top;
 			
 			// Check outputs
 			if (ciphertext == test_ct[idx]) begin
-				$display("TEST %02d PASS: pt=%032h key=%032h ct=%032h", idx+1, test_pt[idx], test_key[idx], ciphertext);
+				$display("TEST %02d PASS: pt=%032h	key=%032h	ct=%032h", idx+1, test_pt[idx], test_key[idx], ciphertext);
 				pass_count = pass_count + 1;
 			end else begin
-				$display("[TEST#%02d] FAIL: pt=%032h key=%032h", idx+1, test_pt[idx], test_key[idx]);
+				$display("TEST %02d FAIL: pt=%032h	key=%032h", idx+1, test_pt[idx], test_key[idx]);
 				$display("Expected: %032h, Got: %032h", test_ct[idx], ciphertext);
 				fail_count = fail_count + 1;
 			end
@@ -126,7 +126,7 @@ module tb_aes_top;
 		
 		
 		$display("==========================================================================");
-		$display("AES-128 Encryption Testbench");
+		$display("AES-128 Baseline Model Encryption Testbench");
 		$display("==========================================================================");
 		$display("Tests 1-21: Fixed plaintext (all-zero), varying key");
 		$display("Tests 22-42: Fixed key (all-zero), varying plaintext");

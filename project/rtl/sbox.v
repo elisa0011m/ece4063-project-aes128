@@ -2,8 +2,9 @@
 
 sbox.v - AES-128 S-box (lookup table implementation)
 	
-	Andrea Lee Mei Jin 		34367047
-	Elisa Naily Mohd Yazid 	33590745
+	Authors:
+		Andrea Lee Mei Jin 		34367047
+		Elisa Naily Mohd Yazid 	33590745
 	
 */
 

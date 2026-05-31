@@ -1,5 +1,5 @@
 /*
-aes_top.v - AES-128 Encryption Core (top level)
+aes_top.v - AES-128 Baseline Encryption Core
 	
 	Architecture:
 		Iterative one-cycle implementation

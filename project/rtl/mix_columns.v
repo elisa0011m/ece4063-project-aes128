@@ -8,8 +8,9 @@ mix_columns.v - AES-128 MixColumns transformation
 		col 2 = state[63:32]
 		col 3 = state[31:0]
 		
-	Andrea Lee Mei Jin 		34367047
-	Elisa Naily Mohd Yazid 	33590745
+	Authors:
+		Andrea Lee Mei Jin 		34367047
+		Elisa Naily Mohd Yazid 	33590745
 	
 */
 
